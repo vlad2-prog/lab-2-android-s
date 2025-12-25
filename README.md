@@ -15,4 +15,4 @@ Android приложение созданное в Android Studio.
 - Android SDK
 
 ## Автор
-marusyafm
+Терехов илья
